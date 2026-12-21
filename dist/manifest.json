@@ -1,7 +1,7 @@
 {
   "name": "腕上量表导入器",
   "icon": "icon.png",
-  "version": "0.9.24",
+  "version": "0.9.25",
   "description": "AI 生成与编辑量表，浏览中文量表资源，并在手表和插件之间同步",
   "author": "pcai7296",
   "website": "https://github.com/pcai7296/wrist-scale-astrobox-plugin",
